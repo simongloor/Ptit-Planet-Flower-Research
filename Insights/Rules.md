@@ -32,6 +32,9 @@ In this pattern, the outer X colors are not touching any O. They will never bree
 -O-X-
 -----
 
+**New flowers can appear on any free tile that is next to a one of their parents, orthogonal and diagonal.**
+Observed a diagonal spawn during the experiments.
+Experiment showed that flowers breed if there is no space that touches both parents.
 
 # Unproven Rules:
 **Only a limited number of flowers can spawn, counted for each tier**

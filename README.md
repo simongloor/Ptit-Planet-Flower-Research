@@ -9,3 +9,7 @@ The effect of KPI is proven through experiments in the game.
 X: Rare Color
 O: Filler Color
 -: Empty Tile
+
+## Test Conditions
+* This was done on a separate account that has a flower farm on the side.
+* The planet is inaccessible to other players except from one assisting account that will water all the flowers daylie. (+1 Water)
