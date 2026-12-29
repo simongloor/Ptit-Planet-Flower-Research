@@ -38,7 +38,7 @@ TBD
 
 ### Proven
 
-TBD
+* Diagonal contacts are enough to create mixes: Shown if X or X rows create a mix.
 
 ### Lacking Data Quality
 
@@ -55,5 +55,4 @@ KPI we might learn about:
 * Number of rare flowers per field: Compare Plus - 1 Rare, Plus - 2 Rare and Y - 3 Rare.
 
 Rules we might learn about:
-* Diagonal contacts are enough to create mixes: Shown if X or X rows create a mix.
 * A rare flower can create more than one offspring per day: Shown if one copy of X or Plus - 1 Rare creates 2 or more mixes on the same day.
