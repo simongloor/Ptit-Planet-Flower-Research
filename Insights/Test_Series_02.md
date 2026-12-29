@@ -38,7 +38,7 @@ TBD
 
 ### Proven
 
-* Diagonal contacts are enough to create mixes: Shown if X or X rows create a mix.
+TBD
 
 ### Lacking Data Quality
 
