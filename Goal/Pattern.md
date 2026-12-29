@@ -1,10 +1,9 @@
-# Legend
-X: Rare Color
-O: Filler Color
--: Empty Space
-
-
 # 3x3 Fields
+
+## Pair
+----
+-XO-
+----
 
 ## X Pattern
 -----
@@ -32,6 +31,13 @@ O: Filler Color
 -O-O-
 -XXX-
 --O--
+-----
+
+## Enclosed Pattern
+-----
+-OOO-
+-OXO-
+-OOO-
 -----
 
 # Infinite Rows
