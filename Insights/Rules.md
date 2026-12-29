@@ -1,5 +1,10 @@
 # Rules
 
+This file documents what we know about the rules that must be upheld in order to allow breeding, based on sources including the results of the tests.
+
+
+## Proven Rules
+
 **Only certain colors of the same species of flower can breed.**
 Proven by players.
 
@@ -11,7 +16,6 @@ Proven by experiment. This pattern never caused new flowers:
 ...-----------...
 ...XXXXXXXXXXX...
 ...-----------...
-
 
 **Flowers are next to eachother, if they have no tile between them. This works orthogonal and diagonally.**
 Proven by experiment. This pattern never caused new flowers:
@@ -29,8 +33,12 @@ In this pattern, the outer X colors are not touching any O. They will never bree
 -----
 
 
-# Uncertain:
-**Only a limited number of flowers can spawn by their tier**
-Common: 
+# Unproven Rules:
+**Only a limited number of flowers can spawn, counted for each tier**
+Grey: 
+Blue:
+Purple:
+Gold (Stellar): Highest yield: 4
 
-**
+**The limit applies to the created flowers, not the attempts on creating mixes**
+Experiment: The Planet will eventually only have stellar-pairs and starter tier pairs. This should let us see a pattern.

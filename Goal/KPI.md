@@ -1,5 +1,9 @@
 
 # KPI
+
+This files lists potential KPI by name and defines them.
+
+
 Mixed-color contacts:	                Number of possible hybrid-producing pairs
 Same-color contacts:	                Number of possible clone-producing pairs
 Unique spawning tiles:	                How many different locations can accommodate offspring

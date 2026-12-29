@@ -1,3 +1,8 @@
+# Pattern
+
+This files lists tested and hypothetical pattern by name and lists their KPI.
+
+
 # 3x3 Fields
 
 ## Pair
