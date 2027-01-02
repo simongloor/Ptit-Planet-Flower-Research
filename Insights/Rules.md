@@ -38,7 +38,7 @@ Experiment showed that flowers breed if there is no space that touches both pare
 
 # Unproven Rules:
 **Only a limited number of flowers can spawn, counted for each tier**
-Grey: 10. Reached exactly on Dec 19 - 21 (main account), and on Jan 1 and Jan 2. One exception to check: 12 on Dec 30.
+Grey: Unknown. Seems to have been passed at times.
 Blue: 10. Reached on Dec 21 (main account) and Dec 31 - Jan 2, never exceeded.
 Purple: Unknown. Highest yield: 5
 Gold (Stellar): 5. Highest yield of the main account, not confirmed as a cap yet.

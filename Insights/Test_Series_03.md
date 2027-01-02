@@ -57,8 +57,9 @@ Order:
 
 ## Test Conditions
 
-* Blue setups: The same species for all setups, both parents are grey. Species and colors: TBD
-* Stellar setups: Purple and grey parents. Species and colors: TBD
+* Blue setups: The same species for all setups, both parents are grey. Species: TBD
+* Blue setups, colors: Every pattern uses the same colors. Start with 5 copies orange (X) and white (O), 5 white and orange, 1 red and white, 1 white and red. Color changes are planned, see the tracking file.
+* Stellar setups: Skye Blue (X, purple) and White (O, grey). Species: TBD
 * Stellar setups: Remove new flowers every day, so that there are always 20 purple flowers. Do not change the layout during the series.
 * Watering: 1 extra watering per day by an alt account, for all setups
 * Copies do not touch each other and do not share free tiles.
