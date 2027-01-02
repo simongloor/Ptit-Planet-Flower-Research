@@ -32,8 +32,8 @@ In this pattern, the outer X colors are not touching any O. They will never bree
 -O-X-
 -----
 
-**New flowers can appear on any free tile that is next to a one of their parents, orthogonal and diagonal.**
-Observed a diagonal spawn during the experiments.
+**New flowers can appear on any free tile that is next to a one of their parents, orthogonally.**
+Observed a spawn during the experiments that only touched one of the parents.
 Experiment showed that flowers breed if there is no space that touches both parents.
 
 # Unproven Rules:
@@ -42,6 +42,9 @@ Grey:
 Blue:
 Purple:
 Gold (Stellar): Highest yield: 4
+
+**New flowers can appear on any free tile that is next to a one of their parents, diagonally.**
+Not seen and documented yet.
 
 **The limit applies to the created flowers, not the attempts on creating mixes**
 Experiment: The Planet will eventually only have stellar-pairs and starter tier pairs. This should let us see a pattern.

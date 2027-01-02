@@ -44,6 +44,25 @@ Free tile overlap: 1.8
 Filler flowers: 4
 Area: 25
 
+## X Pattern - Walled
+-+-+-
+#O#O+
+-#X#-
+#O#O+
+-+-+-
+
+Mixed contacts, orthogonal: 0
+Mixed contacts, diagonal: 4
+Same-color contacts, X-X: 0
+Same-color contacts, O-O: 0
+Free tiles: 14
+Free tiles touching X: 0
+Free tiles touching both colors: 0
+Free tiles per pair: 4.5
+Free tile overlap: 1.29
+Filler flowers: 4
+Area: 19
+
 ## Plus Pattern - 1 Rare
 -----
 --O--

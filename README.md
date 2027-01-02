@@ -9,6 +9,8 @@ The effect of KPI is proven through experiments in the game.
 X: Rare Color
 O: Filler Color
 -: Empty Tile
+#: Tile blocked by an incompatible path
++: Empty tile that allows spawning
 
 ## Test Conditions
 * This was done on a separate account that has a flower farm on the side.
