@@ -38,10 +38,12 @@ Experiment showed that flowers breed if there is no space that touches both pare
 
 # Unproven Rules:
 **Only a limited number of flowers can spawn, counted for each tier**
-Grey: 
-Blue:
-Purple:
-Gold (Stellar): Highest yield: 4
+Grey: 10. Reached exactly on Dec 19 - 21 (main account), and on Jan 1 and Jan 2. One exception to check: 12 on Dec 30.
+Blue: 10. Reached on Dec 21 (main account) and Dec 31 - Jan 2, never exceeded.
+Purple: Unknown. Highest yield: 5
+Gold (Stellar): 5. Highest yield of the main account, not confirmed as a cap yet.
+
+The limits seem to be separate for each tier: On Jan 1, grey and blue were both at 10, but 3 purple and 3 stellar flowers still appeared.
 
 **New flowers can appear on any free tile that is next to a one of their parents, diagonally.**
 Not seen and documented yet.
